@@ -1,0 +1,25 @@
+{
+  "name": "dsh-coral",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "珊瑚：DSH 的分层记忆与检索层（每轮最多注入三行「以前碰过的事」）",
+  "exports": {
+    ".": "./index.js",
+    "./windows": "./windows.js"
+  },
+  "files": [
+    "index.js",
+    "windows.js",
+    "lib/**/*.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "lib/windows.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dsh-coral",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "珊瑚：DSH 的分层记忆与检索层（原话只增不改，按线索现捞）",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node test/machine.mjs && node test/segment.mjs && node test/smoke.mjs && node test/behavior.mjs && node test/windows.mjs && node test/compact.mjs && node run/compact.mjs --demo",
+    "smoke": "node test/smoke.mjs",
+    "sync": "node tools/sync-plugin.mjs",
+    "install-plugin": "node tools/install.mjs",
+    "plugin-check": "node tools/plugin-check.mjs",
+    "compact-demo": "node run/compact.mjs --demo"
+  }
+}

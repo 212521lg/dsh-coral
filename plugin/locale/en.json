@@ -1,0 +1,1 @@
+{ "meta": { "title": "Coral memory", "description": "Before each reply, puts up to three lines of what was said before into context. Raw lines are append-only and can be fetched by segment id." } }

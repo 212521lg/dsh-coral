@@ -1,0 +1,15 @@
+- insert:
+    - id: coral
+      name: dsh-coral
+      config:
+        # 原话文件默认 $CORAL_DIR/stream.jsonl，旧记忆库默认 $CORAL_DIR/memory.json。
+        # CORAL_DIR 缺省为 ~/.coral；要换目录时设环境变量 CORAL_DIR 即可，
+        # 也可以在这里显式写绝对路径：
+        #   file: /path/to/data/stream.jsonl
+        #   memory: /path/to/data/memory.json
+        topK: 3
+        scanRetractions: true
+- insert:
+    - id: multi-window-eye
+      name: dsh-coral/windows
+      config: {}
